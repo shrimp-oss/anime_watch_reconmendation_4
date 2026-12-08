@@ -1,0 +1,130 @@
+main{
+ padding: 16px;
+ max-width: 1200px;
+ margin: 96px auto 16px;
+}
+
+.contact-main {
+ text-align: center;
+}
+
+h2{
+ font-family:serif ;   
+ margin: 24px 0 16px 0;
+ font-weight: 700;
+ font-size: 24px;
+ line-height: 0.0;
+ color: rgb(0, 0, 0);
+}
+
+h3{   
+ margin: 16px 0 8px 0;
+ font-weight: 600;
+ font-size: 22px;
+ color: rgb(179, 94, 91);
+}
+
+.contact-main p,
+.contact-main address,
+.contact-main form,
+.contact-main .copyright-block{
+  text-align: left;
+  margin-left: 0;
+}
+
+form{
+  max-width: 900px;
+  width: 100%;
+  margin: 16px auto;
+  background-color: #41bb42;
+  padding: 16px;
+  border-radius: 8px;
+  border: 10px solid #41bb42;
+  box-sizing: border-box;
+}
+
+fieldset{
+ border: none;
+ padding: 0;
+ margin: 0;
+}
+
+label{
+ font-weight: 600;
+ margin-top: 12px;
+ display: block;
+ color: rgb(255, 254, 254);
+}
+
+input[type="text"],
+input[type="email"],
+
+textarea{
+ width: 100%;
+ padding: 8px;
+ margin-top: 4px;
+ border: 2px solid rgb(192, 192, 207);
+ border-radius: 6px;
+ font-family: inherit;
+ font-size: 16px;
+ box-sizing: border-box;
+ transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+ border-color: red;
+ outline: none;
+ box-shadow: 0 0 5px rgb(244, 67, 0.3);
+}
+
+textarea{
+ min-height: 100px;
+ resize: vertical;
+}
+
+input[type="submit"] {
+ margin-top: 16px;
+ background-color:#9b78c4;
+ color: #ffffff;
+ font-size: medium;
+ border: none;
+ padding: 12px 20px;
+ border-radius: 6px;
+ font-weight: 700;
+ cursor: pointer;
+ transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover,
+input[type="submit"]:focus {
+ background-color: #9b78c4;
+ color: #e50000;
+}
+
+input[disabled],
+textarea[disabled]{
+ background-color: rgb(176, 4, 4);
+ cursor: not-allowed;
+ opacity: 0.6;
+}
+
+address{
+ font-style: normal;
+ line-height: 1.6;
+ margin: 16px 0;
+}
+
+address a{
+ color: black;
+ text-decoration: none;
+ font-weight: 500;
+}
+
+address a:hover,
+address a:focus {
+ text-decoration: underline;
+ color: darkred;
+}
+

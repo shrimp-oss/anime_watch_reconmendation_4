@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="widith=device-wdith, intial-scale=1.0"> 
+  <meta name="description" content="anime watch recommendation contact"> 
+  <title> Anime watch list </title>
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+
+
+<body>
+ <header> 
+     <h1>anime watch list</h1>
+     <input id="hamburger_checkbox" type="checkbox">
+     <label for="hamburger_checkbox" id="hamburger_menu">
+     <img id="hamburger_icon" src="photos/Crunchyroll_logo.jpg" alt="menu" width="24" height="18">
+     <span class="sr-only"> toggle navigation</span> 
+    </label>   
+    <nav>
+     <a href="index.html">home </a>
+     <a href="photos.html">photos</a>
+     <a href="about.html"> about</a>
+     <a class="active_nav" href="contact.html"> contact</a>
+    </nav>  
+ </header>
+ <form>
+   <h2> contact me for more anime recommendations</h2>
+   <label for="name">name:</label>
+   <input type="text" id="name" name="name" placeholder="enter your name"></br>
+   <label for="email">email:</label>
+   <input type="email" id="email" name="email" placeholder="enter your email"></br>
+   <label for="tel">phone:</label>
+   <input type="tel" id="tel" name="tel" placeholder="enter your phone number"></br>
+   <label for="message">message:</label>
+   <textarea id="message" name="message" placeholder="enter your message"></textarea></br>
+   <input type="submit" value="send message for more anime recommendations">
+ </form>
+ <footer>
+   <p>&copy; 2026 crunchyroll</p> 
+ </footer>
+</body>
+</html>
